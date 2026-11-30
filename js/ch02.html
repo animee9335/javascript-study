@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="https://naver.com">네이버</a>
+    <button onclick="handleOncClick()">구글</button>
+    <button onclick="handleOncClick2()">카카오</button>
+
+    <script>
+        function handleOncClick() {
+            window.location.href = "https://google.com";
+        }
+
+        function handleOncClick2() {
+            window.location.replace("https://kakao.com"); // replace는 히스토리를 남기지 않음
+        }
+
+    </script>
+</body>
+
+</html>

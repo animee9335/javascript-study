@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" class="search">
+    <button onclick="handleOnClick()">검색</button>
+
+    <h1>일일일</h1>
+    <h1>이이이</h1>
+    <h1>삼삼삼</h1>
+
+    <script>
+
+        const h1Element = document.getElementsByTagName("h1");
+        const input = document.querySelector(".search");
+        const h1Arr = [];
+
+        for (let i = 0; i < 3; i++) { // 원본 저장
+            h1Arr.push(h1Element[i].innerHTML);
+        }
+
+        function handleOnClick() {
+            for (let i = 0; i < h1Element.length; i++) {
+                h1Element[i].innerText = h1Arr[i];  // 원래 글자로 되돌리기
+
+                if (input.value === h1Arr[i]) { // 원래 글자와 같으면 (+--) 붙이기
+                    h1Element[i].innerText = h1Arr[i] + '(+--)';
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>
